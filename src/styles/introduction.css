@@ -34,6 +34,13 @@ u.underline-highlight {
   border-top-left-radius: 1em;
   border-top-right-radius: 1em;
   background-color: var(--secondary-500);
+  padding: 0.2em 0.5em;
+
+  display: flex;
+  gap: 8px;
+
+  font-size: var(--fs-sm);
+  color: var(--text-950);
 }
 
 .title-bar > p {
@@ -42,18 +49,7 @@ u.underline-highlight {
   gap: 8px;
   font-family: var(--ff-code);
   font-size: var(--fs-sm);
-  color: var(--text-50);
-}
-
-.title-bar > p::before {
-  content: "";
-  display: inline-block;
-  background-image: url("../assets/ellipsis-solid.svg");
-  background-repeat: no-repeat;
-  background-size: contain;
-  width: 32px;
-  aspect-ratio: 1;
-  margin-left: 8px;
+  color: var(--text-950);
 }
 
 .webpage-content {

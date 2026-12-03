@@ -1,6 +1,7 @@
 import projects from "../../data/projects";
 import skills from "../../data/skills";
 import "../styles/introduction.css";
+import { Ellipsis } from "lucide-react";
 
 export default function Introduction() {
   return (
@@ -26,6 +27,7 @@ export default function Introduction() {
       </div>
       <div id="webpage">
         <div className="title-bar">
+          <Ellipsis />
           <p>about-me</p>
         </div>
         <div className="webpage-content">
