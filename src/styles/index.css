@@ -193,6 +193,10 @@ header {
     background-color: transparent;
     cursor: pointer;
   }
+
+  &:focus {
+    outline: none;
+  }
 }
 
 .header-link {
