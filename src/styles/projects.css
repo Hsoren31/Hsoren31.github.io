@@ -61,8 +61,8 @@ div.frame {
 .frame img {
   background-color: var(--secondary-100);
   border-radius: 8px;
-  border: 2px solid var(--secondary-900);
-  box-shadow: 5px 5px 0 1px var(--secondary-900);
+  border: 2px solid var(--border-clr);
+  box-shadow: 5px 5px 0 1px var(--border-clr);
 }
 
 .project-link {
