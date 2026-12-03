@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { ThemeToggle } from "./ThemeToggle";
+
 export default function Header() {
   const [hamburgerOpen, setHamburgerOpen] = useState(false);
 
@@ -25,6 +27,9 @@ export default function Header() {
           data-visible={hamburgerOpen ? "true" : "false"}
           className={`primary-navigation ${hamburgerOpen ? "open" : "close"}`}
         >
+          <li>
+            <ThemeToggle />
+          </li>
           <li>
             <a
               className="header-link"
