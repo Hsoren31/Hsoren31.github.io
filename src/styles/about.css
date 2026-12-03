@@ -19,11 +19,11 @@ section#about > ul {
 
   li {
     padding-bottom: 1rem;
-    border-bottom: 2px solid var(--clr-text);
+    border-bottom: 2px solid var(--background-950);
   }
 
   li:first-child {
-    border-top: 2px solid var(--clr-text);
+    border-top: 2px solid var(--background-950);
     padding-top: 1rem;
   }
 }
