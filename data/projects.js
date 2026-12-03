@@ -17,7 +17,7 @@ export default [
       },
     ],
     githubLink: "https://github.com/Hsoren31/blog-api",
-    imgUrl: "/assets/blog-api.webp",
+    imgUrl: "/assets/blog-reader.png",
   },
   {
     title: "File Uploader",
@@ -28,7 +28,7 @@ export default [
     techStack: ["Express", "Prisma", "Passport.js", "Multer", "Cloudinary"],
     liveLink: "https://fileuploader-production-5183.up.railway.app",
     githubLink: "https://github.com/Hsoren31/file_uploader",
-    imgUrl: "/assets/file-uploader.webp",
+    imgUrl: "/assets/file-uploader.png",
   },
   {
     title: "Inventory App",
@@ -38,6 +38,6 @@ export default [
     techStack: ["Node.js", "Express", "PostgreSQL", "EJS", "CSS"],
     liveLink: "https://inventory-app-production-c7fd.up.railway.app/",
     githubLink: "https://github.com/Hsoren31/inventory-app",
-    imgUrl: "/assets/inventory-app.webp",
+    imgUrl: "/assets/inventory-app.png",
   },
 ];
