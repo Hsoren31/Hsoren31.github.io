@@ -182,6 +182,19 @@ header {
   padding: 8px;
 }
 
+.toggle-theme {
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  color: var(--text-950);
+
+  &:hover {
+    background-color: transparent;
+    cursor: pointer;
+  }
+}
+
 .header-link {
   text-wrap: nowrap;
 }
