@@ -3,13 +3,13 @@
 <style>
   /* Default color for Light Mode */
   .icon-path {
-    fill: #283618;
+    fill: #5ea177; <!-- Primary 500-->
   }
 
   /* Color switch for Dark Mode */
   @media (prefers-color-scheme: dark){
     .icon-path {
-      fill: #afb38c;
+      fill: #5ea177; <!-- Primary 500-->
     }
   }
 </style>
