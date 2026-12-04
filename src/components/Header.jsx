@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { ThemeToggle } from "./ThemeToggle";
+import { Menu, X } from "lucide-react";
 
 export default function Header() {
   const [hamburgerOpen, setHamburgerOpen] = useState(false);
@@ -19,7 +20,13 @@ export default function Header() {
         aria-controls="primary-navigation"
         aria-expanded={hamburgerOpen ? "true" : "false"}
         onClick={toggleHamburger}
-      ></button>
+      >
+        {hamburgerOpen ? (
+          <X aria-hidden="true" size={32} />
+        ) : (
+          <Menu aria-hidden="true" size={32} />
+        )}
+      </button>
 
       <nav>
         <ul
