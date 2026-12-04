@@ -52,6 +52,11 @@ ul.tech-stack {
   color: var(--text-950);
 }
 
+.links {
+  display: flex;
+  flex-wrap: wrap;
+}
+
 div.frame {
   padding: 1em;
   background-color: hsl(from var(--secondary-500) h s l / 0.8);

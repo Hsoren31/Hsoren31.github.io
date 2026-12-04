@@ -160,6 +160,7 @@ a {
   border-radius: 2em;
   background-color: var(--primary-500);
   color: var(--text-50);
+  text-wrap: nowrap;
 
   box-shadow: 3px 3px 0 var(--border-clr);
   transform: translate(0px, 0px);

@@ -8,11 +8,11 @@ export default [
     techStack: ["React", "React Router", "Node.js", "Express", "Prisma", "JWT"],
     liveLink: [
       {
-        title: "Blog",
+        title: "Save Room",
         url: "https://blog-ten-tan-16.vercel.app",
       },
       {
-        title: "Blog Author",
+        title: "Save Room Studio",
         url: "https://blog-author-two.vercel.app",
       },
     ],
