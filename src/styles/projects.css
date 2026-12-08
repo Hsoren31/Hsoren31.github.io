@@ -59,7 +59,7 @@ ul.tech-stack {
 
 div.frame {
   padding: 1em;
-  background-color: hsl(from var(--secondary-500) h s l / 0.8);
+  background-color: hsl(from var(--accent-400) h s l / 0.8);
   border-radius: 1em;
 }
 
@@ -68,9 +68,4 @@ div.frame {
   border-radius: 8px;
   border: 2px solid var(--border-clr);
   box-shadow: 5px 5px 0 1px var(--border-clr);
-}
-
-.project-link {
-  background-color: var(--accent-600);
-  color: var(--text-50);
 }

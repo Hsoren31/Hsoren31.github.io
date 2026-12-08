@@ -60,6 +60,8 @@
   --accent-900: #081a2b;
   --accent-950: #040d16;
 
+  --text-dark: var(--text-950);
+
   /* FONT-SIZE */
   --fs-sm: 0.875rem;
   --fs-base: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
@@ -158,7 +160,7 @@ a {
   padding: 0.5em 1em;
   border: 1px solid var(--border-clr);
   border-radius: 2em;
-  background-color: var(--primary-500);
+  background-color: var(--accent-700);
   color: var(--text-50);
   text-wrap: nowrap;
 
@@ -179,7 +181,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 5;
-  background-color: var(--background-200);
+  background-color: var(--background-400);
   padding: 8px;
 }
 
@@ -206,13 +208,13 @@ header {
 
 .header-link:hover {
   text-decoration: underline;
-  text-decoration-color: var(--primary-500);
+  text-decoration-color: var(--primary-700);
   text-underline-offset: 0.4em;
   text-decoration-thickness: 0.1em;
 }
 
 .header-link.contact {
-  border: 1px solid var(--primary-500);
+  border: 1px solid var(--primary-700);
   padding: 0.3em 0.75em;
   border-radius: 2em;
 
@@ -222,7 +224,7 @@ header {
 .header-link.contact:hover {
   text-decoration: none;
   padding: 0.5em 1em;
-  border-color: var(--primary-500);
+  border-color: var(--primary-700);
 }
 
 .mobile-nav-toggle {
@@ -288,7 +290,7 @@ main > section {
 }
 
 section#contact {
-  background-color: var(--accent-500);
+  background-color: var(--accent-400);
   border: 3px solid var(--border-clr);
   border-radius: 1em;
   padding: clamp(2rem, 4vw, 4rem);
@@ -298,6 +300,11 @@ section#contact {
 
   p {
     color: var(--text-900);
+  }
+
+  a {
+    background-color: var(--secondary-500);
+    color: var(--text-dark);
   }
 }
 
@@ -325,6 +332,7 @@ footer {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  background-color: var(--background-300);
 }
 
 :root[data-theme="dark"] {
@@ -388,6 +396,8 @@ footer {
   --accent-800: #a9cdef;
   --accent-900: #d4e6f7;
   --accent-950: #e9f3fb;
+
+  --text-dark: var(--text-50);
 
   --border-clr: #000000;
 }

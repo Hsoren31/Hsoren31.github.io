@@ -33,7 +33,7 @@ u.underline-highlight {
   border-bottom: 2px solid var(--border-clr);
   border-top-left-radius: 1em;
   border-top-right-radius: 1em;
-  background-color: var(--secondary-500);
+  background-color: var(--secondary-800);
   padding: 0.2em 0.5em;
 
   display: flex;
@@ -56,7 +56,7 @@ u.underline-highlight {
   padding: 1em;
   display: grid;
   gap: 1em;
-  background-color: var(--secondary-200);
+  background-color: var(--secondary-300);
   border-bottom-left-radius: 1em;
   border-bottom-right-radius: 1em;
 }
