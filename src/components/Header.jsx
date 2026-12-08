@@ -35,9 +35,6 @@ export default function Header() {
           className={`primary-navigation ${hamburgerOpen ? "open" : "close"}`}
         >
           <li>
-            <ThemeToggle />
-          </li>
-          <li>
             <a
               className="header-link"
               href="#projects"
@@ -64,6 +61,9 @@ export default function Header() {
             >
               Get in Touch
             </a>
+          </li>
+          <li>
+            <ThemeToggle />
           </li>
         </ul>
       </nav>
