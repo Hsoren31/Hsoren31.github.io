@@ -315,7 +315,7 @@ section#contact {
   color: var(--text-950);
   display: grid;
   gap: 0.5rem;
-
+  box-shadow: 2px 2px 4px hsl(from var(--accent-950) h s l / 0.3);
   p {
     color: var(--text-900);
   }
