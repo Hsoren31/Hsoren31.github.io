@@ -350,7 +350,7 @@ footer {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  background-color: var(--background-50);
+  background-color: var(--background-200);
 }
 
 :root[data-theme="dark"] {
