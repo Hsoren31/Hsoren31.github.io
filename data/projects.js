@@ -1,6 +1,6 @@
 export default [
   {
-    title: "Blog API",
+    title: "Save Room",
     description: [
       "A blogging platform built as a monorepo: one REST API powering two React apps. Readers browse posts and join threaded conversations. Authors write and manage posts from their own dashboard.",
       "Includes JWT authentication, validation middleware, tags, and author profiles.",

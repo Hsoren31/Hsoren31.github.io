@@ -1,3 +1,5 @@
+import { Ellipsis } from "lucide-react";
+
 export default function ProjectItem({ project }) {
   return (
     <div className="project">
@@ -42,8 +44,14 @@ export default function ProjectItem({ project }) {
           </a>
         </div>
       </div>
-      <div className="frame">
-        <img src={project.imgUrl} />
+      <div className="project-webpage">
+        <div className="project-webpage-title-bar">
+          <Ellipsis />
+          <p>{project.title}</p>
+        </div>
+        <div className="project-webpage-content">
+          <img src={project.imgUrl} />
+        </div>
       </div>
     </div>
   );
