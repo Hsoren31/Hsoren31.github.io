@@ -43,7 +43,7 @@ ul.tech-stack {
 }
 
 .tech-stack > p {
-  background-color: var(--primary-400);
+  background-color: var(--primary-300);
   padding: 0.3em 0.8em;
   border-radius: 1em;
   border: 1px solid var(--primary-950);
