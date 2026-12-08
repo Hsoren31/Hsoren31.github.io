@@ -12,7 +12,7 @@
 div.project {
   display: grid;
   gap: 2rem;
-  align-items: center;
+  align-items: start;
   grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr));
 }
 
