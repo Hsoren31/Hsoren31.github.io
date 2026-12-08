@@ -27,6 +27,7 @@ u.underline-highlight {
   max-height: fit-content;
   border-radius: 1em;
   border: 2px solid var(--border-clr);
+  box-shadow: 2px 2px 10px hsl(from var(--background-950) h s l / 0.7);
 }
 
 .title-bar {
