@@ -183,7 +183,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 5;
-  background-color: var(--primary-800);
+  background-color: var(--primary-900);
   padding: 8px;
 
   a {
@@ -214,13 +214,13 @@ header {
 
 .header-link:hover {
   text-decoration: underline;
-  text-decoration-color: var(--primary-700);
+  text-decoration-color: var(--primary-500);
   text-underline-offset: 0.4em;
   text-decoration-thickness: 0.1em;
 }
 
 .header-link.contact {
-  border: 1px solid var(--primary-700);
+  border: 2px solid var(--primary-500);
   padding: 0.3em 0.75em;
   border-radius: 2em;
 
@@ -230,7 +230,7 @@ header {
 .header-link.contact:hover {
   text-decoration: none;
   padding: 0.5em 1em;
-  border-color: var(--primary-700);
+  border-color: var(--primary-500);
 }
 
 .mobile-nav-toggle {
