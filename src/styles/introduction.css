@@ -31,7 +31,7 @@ u.underline-highlight {
 
 .title-bar {
   border-bottom: 2px solid var(--border-clr);
-  border-top-left-radius: 1em;
+  border-top-left-radius: 1.1em;
   border-top-right-radius: 1em;
   background-color: var(--secondary-800);
   padding: 0.2em 0.5em;
